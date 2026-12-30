@@ -1,0 +1,6 @@
+# Örümcek Kapanı: M sayfası yalnızca kendisine bağlantı veriyor
+Y Y
+Y A
+A Y
+A M
+M M

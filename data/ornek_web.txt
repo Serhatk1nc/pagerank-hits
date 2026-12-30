@@ -1,0 +1,7 @@
+# Temel örnek: 3 sayfa (Y = Yahoo, A = Amazon, M = Microsoft)
+# Format: kaynak hedef
+Y Y
+Y A
+A Y
+A M
+M A

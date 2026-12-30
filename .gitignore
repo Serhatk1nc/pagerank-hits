@@ -1,0 +1,23 @@
+# Sanal ortamlar
+venv/
+.venv/
+env/
+
+# Python önbellekleri
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Gizli bilgiler
+.env
+*.key
+
+# Editör / işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Simülatörün --plot ile ürettiği geçici çıktılar
+sonuc*.png

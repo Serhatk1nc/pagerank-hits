@@ -1,0 +1,25 @@
+# Daha gerçekçi küçük örnek: bir üniversitenin web sitesi (11 sayfa)
+# Ana sayfa ve fakülte sayfaları birbirine bağlı; "galeri" bir örümcek kapanı (iki sayfa yalnızca birbirine bağlı),
+# "pdf_yonetmelik" bir ölü yol (çıkış bağlantısı yok).
+anasayfa fakulteler
+anasayfa duyurular
+anasayfa iletisim
+anasayfa galeri1
+fakulteler muhendislik
+fakulteler tip
+fakulteler anasayfa
+muhendislik bilgisayar
+muhendislik elektrik
+muhendislik fakulteler
+bilgisayar muhendislik
+bilgisayar duyurular
+bilgisayar pdf_yonetmelik
+elektrik muhendislik
+elektrik duyurular
+tip fakulteler
+tip duyurular
+duyurular anasayfa
+duyurular pdf_yonetmelik
+iletisim anasayfa
+galeri1 galeri2
+galeri2 galeri1

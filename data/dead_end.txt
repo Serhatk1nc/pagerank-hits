@@ -1,0 +1,5 @@
+# Ölü Yol: M sayfasının hiç çıkış bağlantısı yok
+Y Y
+Y A
+A Y
+A M
