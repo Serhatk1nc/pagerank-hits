@@ -1,0 +1,335 @@
+{
+  "D1_spider_trap": {
+    "alpha_1.0": {
+      "Y": 1.291238349346023e-10,
+      "A": 7.980291874731529e-11,
+      "M": 0.999999999791073,
+      "iterasyon": 103
+    },
+    "alpha_0.85": {
+      "Y": 0.18066561019419863,
+      "A": 0.1267828843424888,
+      "M": 0.692551505463313,
+      "iterasyon": 59
+    },
+    "alpha_0.85_analitik": {
+      "Y": 0.180666,
+      "A": 0.126783,
+      "M": 0.692552
+    }
+  },
+  "D2_dead_end": {
+    "Düzeltme yok (α=1, sızıntı)": {
+      "Y": 1.9728366474914813e-10,
+      "A": 1.2192801024011305e-10,
+      "M": 7.535565450903508e-11,
+      "toplam_kutle": 0.0,
+      "iterasyon": 101
+    },
+    "α=0.85, sızıntı": {
+      "Y": 0.18066561025168076,
+      "A": 0.1267828843780147,
+      "M": 0.10388272587366608,
+      "toplam_kutle": 0.411331,
+      "iterasyon": 57
+    },
+    "α=0.85, yeniden normalize": {
+      "Y": 0.4691496588588226,
+      "A": 0.3077489416584062,
+      "M": 0.2231013994827712,
+      "toplam_kutle": 1.0,
+      "iterasyon": 22
+    },
+    "α=0.85, ölü yoldan ışınlan": {
+      "Y": 0.4392217299142088,
+      "A": 0.30822577539022594,
+      "M": 0.25255249469556473,
+      "toplam_kutle": 1.0,
+      "iterasyon": 20
+    }
+  },
+  "D3_yakinsama": {
+    "Güçlü bağlı rastgele grafik (N=2000)": {
+      "0.50": {
+        "iterasyon": 14,
+        "sure_ms": 44.0,
+        "teorik_iterasyon_ust_sinir": 28,
+        "kendall_tau_vs_0.85": 0.8812,
+        "ilk10_ortak_vs_0.85": 7
+      },
+      "0.85": {
+        "iterasyon": 22,
+        "sure_ms": 60.3,
+        "teorik_iterasyon_ust_sinir": 118,
+        "kendall_tau_vs_0.85": 1.0,
+        "ilk10_ortak_vs_0.85": 10
+      },
+      "0.99": {
+        "iterasyon": 26,
+        "sure_ms": 70.3,
+        "teorik_iterasyon_ust_sinir": 1902,
+        "kendall_tau_vs_0.85": 0.9457,
+        "ilk10_ortak_vs_0.85": 10
+      }
+    },
+    "Aynı grafik + 2 örümcek kapanı (N=2007)": {
+      "0.50": {
+        "iterasyon": 18,
+        "sure_ms": 49.7,
+        "teorik_iterasyon_ust_sinir": 28,
+        "kendall_tau_vs_0.85": 0.8798,
+        "ilk10_ortak_vs_0.85": 7
+      },
+      "0.85": {
+        "iterasyon": 76,
+        "sure_ms": 128.3,
+        "teorik_iterasyon_ust_sinir": 118,
+        "kendall_tau_vs_0.85": 1.0,
+        "ilk10_ortak_vs_0.85": 10
+      },
+      "0.99": {
+        "iterasyon": 1207,
+        "sure_ms": 1666.2,
+        "teorik_iterasyon_ust_sinir": 1902,
+        "kendall_tau_vs_0.85": 0.9459,
+        "ilk10_ortak_vs_0.85": 5
+      }
+    },
+    "tarama": {
+      "Güçlü bağlı rastgele grafik (N=2000)": {
+        "0.05": 5,
+        "0.10": 7,
+        "0.15": 8,
+        "0.20": 8,
+        "0.25": 9,
+        "0.30": 10,
+        "0.35": 11,
+        "0.40": 12,
+        "0.45": 13,
+        "0.50": 14,
+        "0.55": 15,
+        "0.60": 16,
+        "0.65": 17,
+        "0.70": 18,
+        "0.75": 19,
+        "0.80": 20,
+        "0.85": 22,
+        "0.90": 23,
+        "0.95": 25,
+        "0.97": 26,
+        "0.99": 26
+      },
+      "Aynı grafik + 2 örümcek kapanı (N=2007)": {
+        "0.05": 5,
+        "0.10": 7,
+        "0.15": 8,
+        "0.20": 9,
+        "0.25": 10,
+        "0.30": 11,
+        "0.35": 12,
+        "0.40": 14,
+        "0.45": 16,
+        "0.50": 18,
+        "0.55": 21,
+        "0.60": 25,
+        "0.65": 29,
+        "0.70": 35,
+        "0.75": 43,
+        "0.80": 56,
+        "0.85": 76,
+        "0.90": 117,
+        "0.95": 240,
+        "0.97": 402,
+        "0.99": 1207
+      }
+    },
+    "lambda2": {
+      "Güçlü bağlı rastgele grafik (N=2000)": {
+        "0.50": 0.2555,
+        "0.85": 0.4344,
+        "0.99": 0.5059
+      },
+      "Aynı grafik + 2 örümcek kapanı (N=2007)": {
+        "0.50": 0.5,
+        "0.85": 0.85,
+        "0.99": 0.99
+      }
+    }
+  },
+  "D4_tuzak_payi": {
+    "dugum_sayisi": 502,
+    "adil_pay": 0.00398,
+    "pay": {
+      "0.500": 0.00585,
+      "0.850": 0.01473,
+      "0.900": 0.02103,
+      "0.950": 0.03946,
+      "0.975": 0.07435,
+      "1.000": 1.0
+    },
+    "tuzak1_sirasi": {
+      "0.500": 14,
+      "0.850": 1,
+      "0.900": 1,
+      "0.950": 1,
+      "0.975": 1,
+      "1.000": 2
+    }
+  },
+  "D5_hits": {
+    "iterasyon": 56,
+    "authority": {
+      "duyurular": 0.6723,
+      "fakulteler": 0.4339,
+      "muhendislik": 0.4043,
+      "galeri1": 0.2392,
+      "pdf_yonetmelik": 0.2251,
+      "iletisim": 0.2072,
+      "anasayfa": 0.1594,
+      "tip": 0.0868,
+      "bilgisayar": 0.079,
+      "elektrik": 0.079,
+      "galeri2": 0.0
+    },
+    "hub": {
+      "anasayfa": 0.5673,
+      "bilgisayar": 0.4756,
+      "tip": 0.4042,
+      "elektrik": 0.3933,
+      "fakulteler": 0.2377,
+      "muhendislik": 0.2163,
+      "duyurular": 0.1405,
+      "galeri2": 0.0874,
+      "iletisim": 0.0582,
+      "galeri1": 0.0,
+      "pdf_yonetmelik": 0.0
+    },
+    "pagerank": {
+      "galeri1": 0.2147,
+      "galeri2": 0.2013,
+      "anasayfa": 0.1164,
+      "duyurular": 0.0885,
+      "fakulteler": 0.0808,
+      "muhendislik": 0.0689,
+      "pdf_yonetmelik": 0.0673,
+      "iletisim": 0.0436,
+      "tip": 0.0417,
+      "bilgisayar": 0.0384,
+      "elektrik": 0.0384
+    },
+    "ozvektor_max_fark": 1.507083347007665e-11,
+    "ozdeger_orani_l2_l1": 0.6639,
+    "buyuk_grafik": {
+      "hits_iterasyon": 41,
+      "pagerank_iterasyon": 21,
+      "kendall_tau_authority_pagerank": 0.7713
+    }
+  },
+  "D6_istatistik": {
+    "tekrar": 10,
+    "dugum": 1000,
+    "iterasyon": {
+      "0.50": {
+        "kapansiz": {
+          "ortalama": 13.9,
+          "std": 0.32,
+          "ga95": [
+            13.67,
+            14.13
+          ]
+        },
+        "kapanli": {
+          "ortalama": 19.4,
+          "std": 0.52,
+          "ga95": [
+            19.03,
+            19.77
+          ]
+        }
+      },
+      "0.85": {
+        "kapansiz": {
+          "ortalama": 22.7,
+          "std": 1.95,
+          "ga95": [
+            21.31,
+            24.09
+          ]
+        },
+        "kapanli": {
+          "ortalama": 80.7,
+          "std": 1.25,
+          "ga95": [
+            79.8,
+            81.6
+          ]
+        }
+      },
+      "0.99": {
+        "kapansiz": {
+          "ortalama": 28.2,
+          "std": 3.85,
+          "ga95": [
+            25.44,
+            30.96
+          ]
+        },
+        "kapanli": {
+          "ortalama": 1257.5,
+          "std": 18.44,
+          "ga95": [
+            1244.31,
+            1270.69
+          ]
+        }
+      }
+    },
+    "tuzak_payi": {
+      "0.50": {
+        "ortalama": 0.9,
+        "std": 0.05,
+        "ga95": [
+          0.87,
+          0.93
+        ]
+      },
+      "0.85": {
+        "ortalama": 1.89,
+        "std": 0.34,
+        "ga95": [
+          1.64,
+          2.13
+        ]
+      },
+      "0.99": {
+        "ortalama": 18.0,
+        "std": 4.43,
+        "ga95": [
+          14.83,
+          21.17
+        ]
+      }
+    },
+    "testler": {
+      "0.50": {
+        "paired_t": 33.0,
+        "t_p": 1.06e-10,
+        "wilcoxon_p": 0.00195
+      },
+      "0.85": {
+        "paired_t": 89.26,
+        "t_p": 1.41e-14,
+        "wilcoxon_p": 0.00195
+      },
+      "0.99": {
+        "paired_t": 209.79,
+        "t_p": 6.46e-18,
+        "wilcoxon_p": 0.00195
+      },
+      "kapanli_0.99_vs_0.85": {
+        "paired_t": 210.02,
+        "t_p": 6.4e-18
+      }
+    }
+  }
+}
