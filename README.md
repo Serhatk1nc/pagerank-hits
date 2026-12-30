@@ -20,9 +20,12 @@ gösterir. Sonuçlar komut satırı simülatörü ve Streamlit web arayüzü ile
 
 ## Kurulum
 
-1. Depoyu klonlayın ve proje dizinine girin:
+1. Depoyu klonlayın:
    ```bash
    git clone https://github.com/Serhatk1nc/pagerank-hits.git
+   ```
+   Proje dizinine girin:
+   ```bash
    cd pagerank-hits
    ```
 
@@ -46,9 +49,12 @@ gösterir. Sonuçlar komut satırı simülatörü ve Streamlit web arayüzü ile
    PowerShell "running scripts is disabled" hatası verirse önce şu komutu çalıştırın:
    `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
 
-3. Gerekli Python paketlerini yükleyin:
+3. Gerekli Python paketlerini yükleyin. Önce pip'i güncelleyin (isteğe bağlı):
    ```bash
-   pip install --upgrade pip
+   python -m pip install --upgrade pip
+   ```
+   Ardından bağımlılıkları kurun:
+   ```bash
    pip install -r requirements.txt
    ```
 
@@ -76,11 +82,16 @@ Beklenen çıktı:
   sayısal sonuçlar `results/sonuclar.json` dosyasına kaydedilir. Son satırda
   `Deneyler ... sn sürdü.` yazar.
 
-Yalnızca bir kısmını çalıştırmak için:
+Yalnızca örnek grafik sonuçlarını görmek için (birkaç saniye):
 
 ```bash
-python main.py --demo     # yalnızca örnek grafik sonuçları (birkaç saniye)
-python main.py --deney    # yalnızca deneyler
+python main.py --demo
+```
+
+Yalnızca deneyleri çalıştırmak için:
+
+```bash
+python main.py --deney
 ```
 
 ### Web arayüzü
@@ -96,11 +107,33 @@ iterasyon tablosu ve α karşılaştırması bulunur. Kapatmak için konsolda `C
 
 ### Komut satırı simülatörü
 
+Üniversite sitesi örneği:
+
 ```bash
 python simulator.py data/universite_sitesi.txt
+```
+
+Spider trap, teleportation kapalı, ilk iterasyonlar adım adım:
+
+```bash
 python simulator.py data/spider_trap.txt --alpha 1.0 --adim
+```
+
+Dead end, düzeltme kapalı (toplam skor 0'a sızar):
+
+```bash
 python simulator.py data/dead_end.txt --alpha 1.0 --dead-ends leak
+```
+
+200 sayfalık rastgele grafik, α = 0.99:
+
+```bash
 python simulator.py --random 200 --alpha 0.99 --top 10
+```
+
+Tüm seçenekler:
+
+```bash
 python simulator.py --help
 ```
 
